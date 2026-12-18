@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+## SPDX-License-Identifier: MIT
+
 cd seeds/
 mkdir -p {ppm,vips}
 
