@@ -3,3 +3,8 @@
 *.png binary
 *.tiff binary
 *.webp binary
+*.pbm binary
+*.pfm binary
+*.pgm binary
+*.ppm binary
+*.v binary
